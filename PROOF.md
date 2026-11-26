@@ -1,5 +1,11 @@
 # A247728：五项整数数组的计数
 
+**署名：** Chain.Ren · 独立研究
+
+**版本：** [proof-v1.0.0](https://github.com/Asakitan/oeis-a247728/releases/tag/proof-v1.0.0) · 版本日期：2026-11-26（Australia/Sydney）；实际公开时间见 Release。
+
+本证明与验证资料在 OpenAI Codex 的实质协助下形成；不代表学校成果，不主张已完成同行评审或核定全球首证。
+
 记 $a_5(n)$ 为字母取自 $\{0,\ldots,n\}$ 的有序五元组数。要求其中两个连续四项窗都没有两对互不相交下标的和相等。下证 [OEIS A247728](https://oeis.org/A247728) 的经验生成函数：
 
 $$

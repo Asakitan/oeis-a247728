@@ -1,5 +1,9 @@
 # 五项数组的等和禁配（A247728）
 
+**证明署名：** Chain.Ren · 独立研究 · [完整证明](PROOF.md) · 版本日期：2026-11-26
+
+[固定版本证明](https://github.com/Asakitan/oeis-a247728/blob/proof-v1.0.0/PROOF.md) · [GitHub Release 与公开时间](https://github.com/Asakitan/oeis-a247728/releases/tag/proof-v1.0.0) · [引用信息](CITATION.cff)
+
 证明了 OEIS 所列五项数组的普通生成函数和按奇偶分支的计数式。
 
 [OEIS 原条目](https://oeis.org/A247728) · [完整证明](PROOF.md) · [MIT 许可证](LICENSE)
