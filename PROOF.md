@@ -2,9 +2,9 @@
 
 **署名：** Chain.Ren · 独立研究
 
-**版本：** [proof-v1.0.0](https://github.com/Asakitan/oeis-a247728/releases/tag/proof-v1.0.0) · 版本日期：2026-11-26（Australia/Sydney）；实际公开时间见 Release。
+**版本：** [proof-v1.0.1](https://github.com/Asakitan/oeis-a247728/releases/tag/proof-v1.0.1) · 版本日期：2026-11-26（Australia/Sydney）；实际公开时间见 Release。
 
-本证明与验证资料在 OpenAI Codex 的实质协助下形成；不代表学校成果，不主张已完成同行评审或核定全球首证。
+本证明与验证资料在 OpenAI Codex 的实质协助下形成；不代表学校成果，未经同行评审。
 
 记 $a_5(n)$ 为字母取自 $\{0,\ldots,n\}$ 的有序五元组数。要求其中两个连续四项窗都没有两对互不相交下标的和相等。下证 [OEIS A247728](https://oeis.org/A247728) 的经验生成函数：
 
@@ -57,4 +57,4 @@ $$
 
 上面的真分式只有 $1$ 和 $-1$ 两个极点，重数最大为 6，故系数按奇偶各是一条次数至多 5 的多项式。条目给出的候选式为 $n^5+n^4+\tfrac92 n^3+\tfrac32n^2$，当 $n$ 为奇数再加 $\tfrac32(1-n)$。[复核脚本](verify.py) 直接枚举 $n=0,\ldots,11$ 的五元组并与候选式逐项比对。两个奇偶类各有 6 个不同的验证点，次数至多 5 的差多项式在每一类都必为零。生成函数的分母也给出条目所列的递推。∎
 
-R. H. Hardin 给出序列；经验生成函数由 R. J. Mathar 写入 OEIS。本项目不主张最早提出公式或最早证明。
+R. H. Hardin 给出序列；经验生成函数由 R. J. Mathar 写入 OEIS。
